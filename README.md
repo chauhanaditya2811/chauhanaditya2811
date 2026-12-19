@@ -1,3 +1,13 @@
+# Hi, I'm Aditya Chauhan
+
+I'm an MCA student at Pondicherry University and a full-stack developer working with React, Node.js, and PostgreSQL.
+
+## Featured projects
+
+- [In-Memory Rate Limiter](https://github.com/chauhanaditya2811/nodejs-rate-limiter) — A Node.js and Express rate limiter with sliding-window and token-bucket strategies.
+- [Infinite Digital Wall](https://github.com/chauhanaditya2811/infinite-digital-wall) — A personal digital storage and organization platform in development.
+- [Minutes](https://minutess.in) — A hostel quick-commerce platform. Founder and developer.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
